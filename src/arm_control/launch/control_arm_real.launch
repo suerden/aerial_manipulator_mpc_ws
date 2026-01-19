@@ -1,0 +1,8 @@
+<launch>
+
+  <param name="if_simulation" type = "bool" value ="false"/>
+  <group ns="iris_0">
+    <node pkg="arm_control" type="arm_control_real.py" name="control_arm" output="screen">
+    </node>
+  </group>
+</launch>
