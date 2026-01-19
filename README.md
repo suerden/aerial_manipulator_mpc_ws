@@ -8,10 +8,14 @@ roslaunch arm_control control_arm_sim.launch
 roslaunch arm_control real_test_condition.launch 
 roslaunch arm_control control_arm_real.launch 
 
-单独对机械臂仿真：
+单独对机械臂仿真（manipulator_only simulation）：
 roslaunch le_arm le_arm_gazebo.launch
 roslaunch test_fly get_ball_pos.launch 
 roslaunch arm_control control_arm_single.launch 
+
+https://github.com/user-attachments/assets/21fffab5-29e6-470c-8b12-90161bf154fc
+
+
 
 加入视觉定位后的机械臂抓取实验：
 roslaunch camera cube_test.launch
