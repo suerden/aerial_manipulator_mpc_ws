@@ -1,9 +1,3 @@
-同步方式：
-git add .
-git commit -m "2025/12/29提交(3.3)"
-git push -u origin master
-
-username :zhenglihaqi
 
 仿真流程：
 roslaunch le_arm iris_arm.launch
